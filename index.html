@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>路明非喜恶关系图谱</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="ambient ambient-c"></div>
+
+    <main class="page-shell">
+      <div class="phone-frame">
+        <section class="hero">
+          <div class="hero-seal" aria-hidden="true">
+            <span>龙</span>
+          </div>
+          <p class="eyebrow">《龙族》人物专题静态页</p>
+          <div class="hero-meta">
+            <span class="meta-pill">主角视角</span>
+            <span class="meta-pill">默认含剧透</span>
+            <span class="meta-pill">依据 I - IV 主线</span>
+          </div>
+
+          <h1>路明非<br />喜恶关系图谱</h1>
+          <p class="hero-lead">
+            这页没法按“好感度”来排。路明非后来真忘不掉的人，多半都不是因为厉害。是因为有些人曾在雨里回过头，有些人把手伸到了他面前，有些人陪他把最难看的时候熬过去了。再往后，有人留成了旧伤，有人留成了债，怎么都绕不过去。
+          </p>
+
+          <div class="axis-grid">
+            <article class="axis-card">
+              <strong>谁先看见他</strong>
+              <span>从无人问津，到第一次被认真对待。</span>
+            </article>
+            <article class="axis-card">
+              <strong>谁跟他并肩</strong>
+              <span>关键时刻，能不能把后背交出去。</span>
+            </article>
+            <article class="axis-card">
+              <strong>谁让他亏欠</strong>
+              <span>没能保护住的人，会长期改写他的判断。</span>
+            </article>
+            <article class="axis-card">
+              <strong>谁逼他失去</strong>
+              <span>真正的恨，往往来自被迫付出代价。</span>
+            </article>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card">
+              <strong id="stat-tier-count">5</strong>
+              <span>情感层级</span>
+            </article>
+            <article class="stat-card">
+              <strong id="stat-character-count">20</strong>
+              <span>关系节点</span>
+            </article>
+            <article class="stat-card">
+              <strong id="stat-featured-count">3</strong>
+              <span>核心海报人物</span>
+            </article>
+          </div>
+        </section>
+
+        <nav class="tier-nav" id="tier-nav" aria-label="Tier Navigation"></nav>
+
+        <section class="intro-card">
+          <p class="intro-kicker">理解前提</p>
+          <h2>留在他心里的，从来不是输赢</h2>
+          <p>
+            说到底，压在心上的事都不大。无非是谁在雨夜里回了头，谁在东京街头陪他走过一段路，谁在网线那头陪他把废话说到深夜。可人这一辈子，偏偏就是会被这种小事拽住。等到后面真出了事，名字也就一下子重了。
+          </p>
+          <div class="note-row">
+            <span class="warning-chip">这不是战力榜</span>
+            <span class="warning-chip">也不是道德审判</span>
+            <span class="warning-chip">而是主观情感地图</span>
+            <span class="warning-chip">点头像看完整人物档案</span>
+          </div>
+        </section>
+
+        <div id="content"></div>
+
+        <p class="page-note">
+          注：页面主要依据《火之晨曦》《悼亡者之瞳》《黑月之潮》《奥丁之渊》主线章节整理；部分父母线判断综合了后续篇章披露出的线索。此页是“路明非视角的主观关系图谱”，不是官方设定表。
+        </p>
+      </div>
+    </main>
+
+    <div class="dossier-overlay" id="dossier-overlay" hidden aria-hidden="true">
+      <button class="dossier-backdrop" type="button" data-dossier-close aria-label="关闭人物档案"></button>
+      <section
+        class="dossier-panel"
+        id="dossier-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="dossier-title"
+        tabindex="-1"
+      >
+        <button class="dossier-close" type="button" data-dossier-close aria-label="关闭人物档案">
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="dossier-panel-body" id="dossier-content"></div>
+      </section>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
